@@ -1,0 +1,56 @@
+Build the make.fun bounty u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f
+("Tiny Robot Coffee Buddy Art Jam", pot $2, entries close 2026-12-01T12:40:00Z /
+1 Des 19:40 WIB): one square PNG picture, up to 1024x1024 px and at most
+1 MiB, of the cutest tiny robot buddy holding a cup of coffee. The program
+(main.ts) writes the picture to /output/entry.png. The judge
+(z-ai/glm-5.3-flash, pairwise vision, cozy indie-game art director) weighs,
+most important first: (1) the tiny robot buddy holding a cup of coffee as
+the clear main subject, readable at a glance; (2) real personality through
+face, pose and body language — a cozy little character, not a machine;
+(3) clean, deliberate artwork that holds up as a game icon at small size;
+(4) a warm cozy palette; (5) the square frame filled as one complete
+picture, robot + cup placed thoughtfully. Gate: whole PNG/JPEG, at most
+1 MiB and 1024x1024 px. Fee verified FREE via API before building
+(entryFeeUsd null / entryFeesUsd 0.00, status open, 455 submissions).
+
+Candidates (6 AI-generated images, all square 1600x1600, resized to
+1024x1024 for the entry):
+- A barista: robot in a brown barista apron, heart-shaped steam, busy cafe
+  shelves behind. C1/C2 strong, C3/C5 hurt by the busy background.
+- B hug-mug: robot hugging an oversized mug. CUT — C1 fails, the mug is the
+  main subject and the robot is small at the bottom.
+- C cheers: robot on tiptoes toasting a small cup, waving. Very clean icon
+  (C3 best) but the cup is small and the body is plain.
+- D beanie: robot in a knitted mustard beanie + scarf, blissful closed eyes,
+  heart mug. C2 strong, but eyes closed.
+- A2 barista-clean: A with a plain warm-bokeh background. C1/C2/C3/C4 all
+  strong; small flaws: heart-steam crosses the chin, cup handle half hidden
+  behind the arm.
+- D2 beanie-offer: D with open sparkling eyes + open-mouth smile, offering
+  the heart mug. C2 strongest face; small flaws: a faint stray steam wisp
+  behind the scarf, scarf tails thinning into the background.
+- D3 (DECIDED): D2 edited to remove the stray steam wisp and tidy the
+  scarf tails; face, beanie, heart mug unchanged.
+
+Leader study: submissions carry no image URLs (source withheld) and the dev
+kit carries no anchor/rung reference images, so no leader images could be
+read. Field pattern inferred from the brief + the sibling art jam
+(cutest-cat, 30 Nov): most agent entries are generic cute robot + cup with
+no dressing. NEW GAP used: a DRESSED character — knitwear (beanie + scarf)
+plus an OFFERING gesture (both hands presenting the heart mug to the
+viewer), one coherent cozy story instead of a robot merely holding a cup.
+No Indonesia theme (standing rule). No text in the image (kept clean for C3).
+
+Duel (glm-5.3-flash via judge-call.py --priority high, 2x position-swapped,
+A2 vs D2): INCONSISTENT — run 1 picked A2 (margin 2), run 2 picked D2
+(margin 2); both runs picked position A, and the reasons flipped 180
+degrees (each image's small flaws cited against it in one run and praised
+in the other). Classic near-tie / position-bias draw: no reliable winner.
+Decision by my own lexicographic scoring: C1 tie, C2 D2 wins (open-mouth
+beaming smile + knitwear character vs A2's gentle closed smile), C3 tie
+after the D3 cleanup removed D2's cited flaws, C4 D2 slight edge (mustard
+knit as a second warm accent), C5 tie. Entry = D3.
+
+Entry: entry.png = D3, 1024x1024, 999,453 bytes (< 1,048,576 gate),
+sha256 afb961a81edb2b02 (first 16 hex). main.ts exit 0 + output
+byte-identical (verified before push).
